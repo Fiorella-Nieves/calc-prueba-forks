@@ -94,3 +94,4 @@ C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\refint\clase 3 culcu.dl
 C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.pdb
 C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.genruntimeconfig.cache
 C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\ref\clase 3 culcu.dll
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.sourcelink.json
