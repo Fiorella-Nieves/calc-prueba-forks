@@ -17,7 +17,7 @@ public class CalcController : Controller
         int result = 0;
         switch (operacion)
         {
-            
+
             case "sumar":
                 result = a + b;
                 break;
@@ -44,7 +44,8 @@ public class CalcController : Controller
                 return View("Index");
         }
 
-        return View("Index", result);
-    }
+        ViewData["result"] = result; //guardo el resultado en la vista
+        return View("Index");
+    }   
 
 }
