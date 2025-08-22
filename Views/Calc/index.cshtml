@@ -1,0 +1,20 @@
+<div class="text-center">
+    <h1 class="display-4">Bienvenides</h1>
+</div>
+
+<div class="text-center">
+        <h2>Calculadora</h2>
+    <form asp-action="Operation" asp-controller="Calc" method="post"> //acción= operacion (metodo), controller correspondiente y metodo es post de poner
+
+        <select name="tipoOperacion" class="form-select">
+            <option value="suma">Suma</option>
+            <option value="resta">Resta</option>
+            <option value="multiplicacion">Multiplicación</option>
+            <option value="division">División</option>
+
+        <input type=text name="operacion" placehholder="Ingrese la operación">
+        <input type=number name="a" placeholder="Ingrese el primer número">
+        <input type=number name="b" placeholder="Ingrese el segundo número">
+        <button type="submit" class="btn btn-primary">Calcular</button>
+    </form>
+</div>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "clase 3 culcu/1.0.0": {
+        "runtime": {
+          "clase 3 culcu.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "clase 3 culcu/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

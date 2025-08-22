@@ -1,0 +1,96 @@
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\appsettings.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.staticwebassets.runtime.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.staticwebassets.endpoints.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.exe
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.deps.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.runtimeconfig.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.dll
+C:\Users\Fiorella\Desktop\clase 3 culcu\bin\Debug\net9.0\clase 3 culcu.pdb
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.AssemblyInfoInputs.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.AssemblyInfo.cs
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.csproj.CoreCompileInputs.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.RazorAssemblyInfo.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.RazorAssemblyInfo.cs
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\scopedcss\bundle\clase 3 culcu.styles.css
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\scopedcss\projectbundle\clase 3 culcu.bundle.scp.css
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\4y25lwknzt-b9sayid5wm.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\7c0j7nq74m-61n19gt1b8.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\yzljfqxtdj-xtxxf3hu2r.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\sf265sp13p-bqjiyaj88i.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\u53vhidkv8-c2jlpeoesf.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\l2sgjdlanl-erw9l3u2r3.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\phgvnf7jh5-aexeepp0ev.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ibat28dzsr-d7shbmvgxk.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ggtt03eufq-ausgxo2sd3.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\04h7vnoo9u-k8d9w2qqmf.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\lqknbpojpq-cosvhxvwiu.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\k2ilddptfv-ub07r2b239.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\k4r315rqjj-fvhpjtyr6v.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\icvo8uofvo-b7pk76d08c.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\yq3kkg8ixx-fsbi9cje9m.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\68au77yh06-rzd6atqjts.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\e4jtg2j61e-ee0r1s7dh0.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ofsoscywc0-dxx9fxp4il.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\jqpbbqkbdg-jd9uben2k1.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\rrst3olssq-khv3u5hwcm.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\9dmczd4seo-r4e9w2rdcm.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\xiwmrwf362-lcd1t2u6c8.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\owmyep2ysb-c2oey78nd0.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\5onvstoz6d-tdbxkamptv.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\nrnmissw1t-j5mq2jizvt.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\urbh8f8pce-06098lyss8.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\pockw7dt1p-nvvlpmu67g.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\2qi4793fng-s35ty4nyc5.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\yjydwil7jg-pj5nd1wqec.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\4ppmemqp46-46ein0sx1k.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\uj12kesnsr-v0zj4ognzu.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\t2es8zk81y-37tfw0ft22.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\e9jpx50p7t-hrwsygsryq.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\guf5s0v03x-pk9g2wxc8p.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\mg3od3ed2y-ft3s53vfgj.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ojsypegk3x-6cfz1n2cew.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ffwo9lt7dh-6pdc2jztkx.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\osgp2nqq08-493y06b0oq.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\k180llu08u-iovd86k7lj.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ofdrhyxnxc-vr1egmr9el.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\gb06h8zhbz-kbrnm935zg.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\p6o9f6an55-jj8uyg4cgr.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\hwq3n7miey-y7v9cxd14o.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\63dtpys5s2-notf2xhcfb.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\f2o5gv4uwr-h1s4sie4z3.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\aeklk53avw-63fj8s7r0e.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\nqsbwkxqyc-0j3bgjxly4.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\qts55q5ufb-47otxtyo56.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\y90xwsqaf0-4v8eqarkd7.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ust2l0yvud-356vix0kms.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\2c1ddhpdtn-83jwlth58m.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\1uqt7orfvz-mrlpezrjn3.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\bw7zdtbvn1-lzl9nlhx6b.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\qzw3s8kodk-ag7o75518u.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\7d0rfd5tnq-x0q3zqp4vz.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\22mr3ayrd9-0i3buxo5is.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\iiluykhwhd-o1o13a6vjx.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\1gt2cry0ol-ttgo8qnofa.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\f8woavjpzy-2z0ns9nrw6.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\ypukykezch-muycvpuwrr.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\u34t434qi1-87fc7y1x7t.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\tqkt6qa02v-mlv21k5csn.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\a7i07q6cr6-3743gwz5vt.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\compressed\e0w617qovu-3743gwz5vt.gz
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.dll
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\refint\clase 3 culcu.dll
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.pdb
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\clase 3 culcu.genruntimeconfig.cache
+C:\Users\Fiorella\Desktop\clase 3 culcu\obj\Debug\net9.0\ref\clase 3 culcu.dll
